@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panel | Portfolio</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="admin-page">
+  <main class="container">
+  <a class="back-link" href="index.html">← Back to portfolio</a>
+  <h1>Portfolio <span>Admin</span></h1>
+  
+  <section class="admin-card" id="loginSection">
+    <h2>Admin Login</h2>
+    <form id="loginForm">
+      <input name="username" required placeholder="Admin username">
+      <input name="password" type="password" required placeholder="Admin password">
+      <button class="btn">Login</button>
+    </form>
+    <p id="loginStatus" class="form-status"></p>
+  </section>
+  <section class="admin-card" id="dashboard" hidden>
+    <div class="admin-post">
+      <h2>Manage Blog Posts</h2>
+      <button id="logoutBtn" type="button">Logout</button>
+    </div>
+    <form id="postForm">
+      <input name="title" required maxlength="120" placeholder="Post title">
+      <textarea name="content" required maxlength="5000" rows="5" placeholder="Post content"></textarea>
+      <button class="btn">Publish Post</button>
+    </form>
+    <p id="postStatus" class="form-status"></p>
+    <h2>Published Posts</h2>
+    <div id="adminPosts"></div>
+  </section>
+</main><script src="admin.js"></script></body></html>
